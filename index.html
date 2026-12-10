@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KRISHNA WASHINGTON &mdash; Official Artist Portal &amp; Kirdaar Nama</title>
+  <meta name="description" content="Official artist portal of Krishna Washington. Stream and download all 8 tracks from the debut Punjabi hip-hop album Kirdaar Nama for free." />
+  <meta name="keywords" content="Krishna Washington, Kirdaar Nama, Kamm Bolde, Uche Kirdaar, Punjabi Hip Hop, Free MP3 Download, Malwa Hip Hop" />
+  <meta name="author" content="Krishna Washington" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="KRISHNA WASHINGTON — Official Music Portal" />
+  <meta property="og:description" content="Stream and download Kirdaar Nama (8 Tracks) directly on the official Krishna Washington portal." />
+  <meta property="og:type" content="music.musician" />
+
+  <!-- Google Search Rich Results Schema -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicGroup",
+      "name": "Krishna Washington",
+      "alternateName": "ਕ੍ਰਿਸ਼ਨਾ ਵਾਸ਼ਿੰਗਟਨ",
+      "genre": ["Punjabi Hip-Hop", "Malwa Hip-Hop", "Deep Trap"],
+      "email": "krishnawashington@gmail.com",
+      "sameAs": [
+        "https://www.youtube.com/@krishnawashington",
+        "https://x.com/krishnaw_off"
+      ],
+      "album": {
+        "@type": "MusicAlbum",
+        "name": "Kirdaar Nama",
+        "numTracks": 8,
+        "datePublished": "2026-12-10",
+        "track": [
+          { "@type": "MusicRecording", "position": 1, "name": "Kamm Bolde" },
+          { "@type": "MusicRecording", "position": 2, "name": "Uche Kirdaar" },
+          { "@type": "MusicRecording", "position": 3, "name": "Khamoshiyan" },
+          { "@type": "MusicRecording", "position": 4, "name": "Sache Yaar" },
+          { "@type": "MusicRecording", "position": 5, "name": "Be-Guroor" },
+          { "@type": "MusicRecording", "position": 6, "name": "Waqt Da Hisaab" },
+          { "@type": "MusicRecording", "position": 7, "name": "Asli Heere" },
+          { "@type": "MusicRecording", "position": 8, "name": "Muqaam" }
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Krishna Washington?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Krishna Washington is an independent Punjabi hip-hop artist and lyricist creating Malwa-rooted poetic rap and deep trap music."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I stream and download Kirdaar Nama for free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, all 8 tracks from Krishna Washington's debut album Kirdaar Nama are available to stream and download for free on the official artist website."
+          }
+        }
+      ]
+    }
+  ]
+  </script>
+
+  <!-- Sharp Editorial & Technical Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #050506;
+      --surface: #0b0b0d;
+      --surface-hover: #121216;
+      --red: #d90429;
+      --red-hover: #ef233c;
+      --red-dim: rgba(217, 4, 41, 0.14);
+      --border: #1e1e24;
+      --border-strong: #2e2e38;
+      --text: #f8f9fa;
+      --muted: #8d99ae;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.5;
+      padding-bottom: 92px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Architectural Top Grid Hairlines */
+    .shell {
+      max-width: 1240px;
+      margin: 0 auto;
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 200;
+      background: rgba(5, 5, 6, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+    }
+
+    .logo {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .logo-mark {
+      width: 10px;
+      height: 10px;
+      background: var(--red);
+      display: inline-block;
+    }
+
+    .nav-menu {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-menu a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-family: 'JetBrains Mono', monospace;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      transition: color 0.2s;
+    }
+
+    .nav-menu a:hover {
+      color: var(--text);
+    }
+
+    /* Hero Section - Sharp Editorial Split */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-left {
+      padding: 4.5rem 2.5rem;
+      border-right: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .status-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--red);
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      padding: 0.45rem 0.9rem;
+      width: fit-content;
+      margin-bottom: 2rem;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--red);
+      animation: pulse 1.4s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+
+    .hero h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.7rem, 5.2vw, 4.7rem);
+      font-weight: 800;
+      line-height: 0.96;
+      letter-spacing: -0.02em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 span {
+      display: block;
+      color: var(--red);
+    }
+
+    .hero-sub {
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 520px;
+      margin-bottom: 2.2rem;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.85rem 1.5rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-red {
+      background: var(--red);
+      color: #fff;
+    }
+
+    .btn-red:hover {
+      background: var(--red-hover);
+    }
+
+    .btn-dark {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border-strong);
+    }
+
+    .btn-dark:hover {
+      border-color: var(--red);
+      background: var(--red-dim);
+    }
+
+    /* Sharp Monochrome Portrait Box */
+    .hero-right {
+      padding: 2.5rem;
+      background: var(--surface);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .portrait-box {
+      border: 1px solid var(--border-strong);
+      background: #000;
+      position: relative;
+    }
+
+    .portrait-box img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+      filter: grayscale(100%) contrast(1.22);
+    }
+
+    .portrait-meta {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.85rem 1rem;
+      border-top: 1px solid var(--border-strong);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .portrait-meta strong {
+      color: var(--red);
+    }
+
+    /* Section Header Bar */
+    .section-bar {
+      padding: 1.5rem 2.5rem;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .section-bar h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+
+    .section-bar span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--red);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    /* Sharp Interactive Tracklist Table */
+    .track-table {
+      width: 100%;
+    }
+
+    .track-item {
+      display: grid;
+      grid-template-columns: 60px 1.4fr 1fr auto;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.15rem 2.5rem;
+      border-bottom: 1px solid var(--border);
+      transition: background 0.18s ease;
+      cursor: pointer;
+    }
+
+    .track-item:hover, .track-item.is-playing {
+      background: var(--surface-hover);
+    }
+
+    .track-item.is-playing {
+      border-left: 3px solid var(--red);
+    }
+
+    .t-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.85rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .track-item.is-playing .t-num {
+      color: var(--red);
+    }
+
+    .t-title {
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--text);
+    }
+
+    .t-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .t-genre {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .t-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .action-btn {
+      padding: 0.5rem 0.95rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--text);
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .action-btn:hover {
+      border-color: var(--red);
+      background: var(--red);
+      color: #fff;
+    }
+
+    .action-btn.dl-btn {
+      border-color: rgba(217, 4, 41, 0.45);
+      color: #ff4d6d;
+    }
+
+    .action-btn.dl-btn:hover {
+      background: var(--red);
+      color: #fff;
+    }
+
+    /* About & Specs Grid */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .about-col {
+      padding: 3rem 2.5rem;
+      border-right: 1px solid var(--border);
+    }
+
+    .about-col p {
+      color: #d1d5db;
+      font-size: 0.98rem;
+      margin-bottom: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .links-col {
+      padding: 3rem 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      background: var(--surface);
+    }
+
+    .link-box {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 1.2rem;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.2s;
+    }
+
+    .link-box:hover {
+      border-color: var(--red);
+    }
+
+    .link-box small {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--red);
+      text-transform: uppercase;
+      display: block;
+    }
+
+    .link-box strong {
+      font-size: 0.92rem;
+    }
+
+    /* FAQ Section */
+    .faq-list {
+      border-bottom: 1px solid var(--border);
+    }
+
+    details {
+      border-bottom: 1px solid var(--border);
+      padding: 1.3rem 2.5rem;
+    }
+
+    details:last-child {
+      border-bottom: none;
+    }
+
+    summary {
+      font-weight: 600;
+      font-size: 0.98rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::after {
+      content: "+";
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--red);
+      font-size: 1.2rem;
+    }
+
+    details[open] summary::after {
+      content: "—";
+    }
+
+    details p {
+      margin-top: 0.8rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+      max-width: 780px;
+    }
+
+    footer {
+      padding: 1.8rem 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* Real Working Bottom Studio Audio Player */
+    .studio-player {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 500;
+      background: #09090b;
+      border-top: 1px solid var(--red);
+      padding: 0.85rem 2rem;
+    }
+
+    .player-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 260px 1fr auto;
+      align-items: center;
+      gap: 1.5rem;
+    }
+
+    .now-playing {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .eq-mini {
+      display: flex;
+      align-items: flex-end;
+      gap: 3px;
+      height: 18px;
+    }
+
+    .eq-mini span {
+      width: 3px;
+      height: 6px;
+      background: var(--red);
+      transition: height 0.2s;
+    }
+
+    .eq-mini.active span {
+      animation: eqAnim 0.7s infinite alternate;
+    }
+
+    .eq-mini.active span:nth-child(2) { animation-delay: 0.2s; }
+    .eq-mini.active span:nth-child(3) { animation-delay: 0.35s; }
+    .eq-mini.active span:nth-child(4) { animation-delay: 0.1s; }
+
+    @keyframes eqAnim {
+      0% { height: 4px; }
+      100% { height: 18px; }
+    }
+
+    .now-playing strong {
+      display: block;
+      font-size: 0.9rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .now-playing small {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--muted);
+    }
+
+    .player-center {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .play-toggle {
+      background: var(--red);
+      color: #fff;
+      border: none;
+      padding: 0.55rem 1.1rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .play-toggle:hover {
+      background: var(--red-hover);
+    }
+
+    .seek-bar {
+      flex: 1;
+      accent-color: var(--red);
+      height: 4px;
+      cursor: pointer;
+    }
+
+    .time-readout {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--muted);
+      min-width: 88px;
+      text-align: right;
+    }
+
+    @media (max-width: 900px) {
+      .hero, .info-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-left, .about-col {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+      .track-item {
+        grid-template-columns: 40px 1fr;
+      }
+      .t-genre {
+        display: none;
+      }
+      .t-actions {
+        grid-column: 2;
+      }
+      .player-inner {
+        grid-template-columns: 1fr;
+        gap: 0.6rem;
+      }
+      body {
+        padding-bottom: 135px;
+      }
+      .nav-menu {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-mark"></span>
+        KRISHNA WASHINGTON
+      </a>
+      <nav class="nav-menu">
+        <a href="#tracks">01 / Tracks</a>
+        <a href="#about">02 / Profile</a>
+        <a href="#faq">03 / FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="shell">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-left">
+        <div>
+          <div class="status-tag">
+            <span class="status-dot"></span>
+            Debut Album &bull; Kirdaar Nama (Free Stream &amp; MP3)
+          </div>
+          <h1>
+            KRISHNA
+            <span>WASHINGTON</span>
+          </h1>
+          <p class="hero-sub">
+            Bolde ne ghatt, saade kamm bolde. Independent Punjabi hip-hop &amp; Malwa trap artist. Stream all 8 tracks directly on this portal or download official MP3s for free.
+          </p>
+        </div>
+
+        <div class="hero-cta">
+          <button class="btn btn-red" onclick="playTrack(0)">&#9654; Play Album</button>
+          <a href="https://www.youtube.com/@krishnawashington" target="_blank" rel="noopener" class="btn btn-dark">YouTube Official</a>
+          <a href="https://x.com/krishnaw_off" target="_blank" rel="noopener" class="btn btn-dark">X (@krishnaw_off)</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="portrait-box">
+          <!-- Save your cropped black & white portrait as profile.jpg in the same folder -->
+          <img src="profile.jpg" alt="Krishna Washington Official Black and White Portrait" />
+          <div class="portrait-meta">
+            <span>ARTIST // KW-01</span>
+            <strong>PUNJAB, INDIA</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tracklist with Built-in Stream & Free Download -->
+    <section id="tracks">
+      <div class="section-bar">
+        <h2>Kirdaar Nama &mdash; Official Tracklist</h2>
+        <span>8 Tracks &bull; Stream &amp; Free MP3</span>
+      </div>
+
+      <div class="track-table" id="trackContainer"></div>
+    </section>
+
+    <!-- About & Official Links -->
+    <section id="about" class="info-grid">
+      <div class="about-col">
+        <span class="mono" style="color: var(--red); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; display: block; margin-bottom: 0.8rem;">02 // Artist Bio</span>
+        <h2 style="font-family: 'Syne', sans-serif; font-size: 1.7rem; text-transform: uppercase; margin-bottom: 1.2rem;">Silent Hustle. Heavy Sound.</h2>
+        <p>
+          <strong>Krishna Washington</strong> is an independent Punjabi hip-hop artist and lyricist crafting raw Malwa street poetry layered over dark, bass-heavy trap and traditional folk instrumentation.
+        </p>
+        <p>
+          Every track on his 8-song debut project <strong>Kirdaar Nama</strong> reflects self-respect (<em>khuddari</em>), brotherhood, and letting real work speak louder than noise.
+        </p>
+      </div>
+
+      <div class="links-col">
+        <span class="mono" style="color: var(--red); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;">Verified Channels</span>
+        <a href="https://www.youtube.com/@krishnawashington" target="_blank" rel="noopener" class="link-box">
+          <div>
+            <small>YouTube Channel</small>
+            <strong>@krishnawashington</strong>
+          </div>
+          <span class="mono">&rarr;</span>
+        </a>
+        <a href="https://x.com/krishnaw_off" target="_blank" rel="noopener" class="link-box">
+          <div>
+            <small>X (Twitter)</small>
+            <strong>@krishnaw_off</strong>
+          </div>
+          <span class="mono">&rarr;</span>
+        </a>
+        <a href="mailto:krishnawashington@gmail.com" class="link-box">
+          <div>
+            <small>Management &amp; Bookings</small>
+            <strong>krishnawashington@gmail.com</strong>
+          </div>
+          <span class="mono">&rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SEO FAQ -->
+    <section id="faq" class="faq-list">
+      <div class="section-bar">
+        <h2>Artist Information &amp; FAQ</h2>
+        <span>03 // Search Index</span>
+      </div>
+      <details open>
+        <summary>Who is Krishna Washington?</summary>
+        <p>Krishna Washington is an independent Punjabi hip-hop artist and songwriter known for his Malwa Punjabi lyricism and debut 8-track album <em>Kirdaar Nama</em>.</p>
+      </details>
+      <details>
+        <summary>How can I listen to and download Krishna Washington's songs for free?</summary>
+        <p>Click <strong>Play</strong> next to any track on this website to stream it immediately in the studio player, or click <strong>Free MP3</strong> to download the audio file directly to your device.</p>
+      </details>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 KRISHNA WASHINGTON. ALL RIGHTS RESERVED.</span>
+      <span>OFFICIAL INDEPENDENT ARTIST PORTAL</span>
+    </footer>
+  </div>
+
+  <!-- Fixed Bottom Audio Player -->
+  <div class="studio-player">
+    <div class="player-inner">
+      <div class="now-playing">
+        <div class="eq-mini" id="eqMini">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <div>
+          <strong id="npTitle">01. Kamm Bolde</strong>
+          <small id="npSub">Krishna Washington &bull; Kirdaar Nama</small>
+        </div>
+      </div>
+
+      <div class="player-center">
+        <button class="play-toggle" id="masterPlayBtn" onclick="togglePlay()">&#9654; Play</button>
+        <input type="range" class="seek-bar" id="seekBar" value="0" min="0" max="100" />
+        <span class="time-readout" id="timeReadout">0:00 / 0:00</span>
+      </div>
+
+      <div>
+        <a id="npDownloadBtn" href="audio/01-kamm-bolde.mp3" download="Krishna Washington - Kamm Bolde.mp3" class="action-btn dl-btn">
+          &darr; Download MP3
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <audio id="audioEngine" preload="metadata"></audio>
+
+  <script>
+    const albumTracks = [
+      {
+        num: "01",
+        title: "Kamm Bolde",
+        genre: "Malwa Deep Trap • 90 BPM",
+        file: "audio/01-kamm-bolde.mp3",
+        downloadName: "Krishna Washington - Kamm Bolde.mp3"
+      },
+      {
+        num: "02",
+        title: "Uche Kirdaar",
+        genre: "Malwa Trap & Tumbi • 90 BPM",
+        file: "audio/02-uche-kirdaar.mp3",
+        downloadName: "Krishna Washington - Uche Kirdaar.mp3"
+      },
+      {
+        num: "03",
+        title: "Khamoshiyan",
+        genre: "Nocturnal Dark Trap • 90 BPM",
+        file: "audio/03-khamoshiyan.mp3",
+        downloadName: "Krishna Washington - Khamoshiyan.mp3"
+      },
+      {
+        num: "04",
+        title: "Sache Yaar",
+        genre: "Punjabi Hip-Hop & Algoza • 80 BPM",
+        file: "audio/04-sache-yaar.mp3",
+        downloadName: "Krishna Washington - Sache Yaar.mp3"
+      },
+      {
+        num: "05",
+        title: "Be-Guroor",
+        genre: "Heavy Baritone Trap • 80 BPM",
+        file: "audio/05-be-guroor.mp3",
+        downloadName: "Krishna Washington - Be-Guroor.mp3"
+      },
+      {
+        num: "06",
+        title: "Waqt Da Hisaab",
+        genre: "Malwa Hip-Hop • 90 BPM",
+        file: "audio/06-waqt-da-hisaab.mp3",
+        downloadName: "Krishna Washington - Waqt Da Hisaab.mp3"
+      },
+      {
+        num: "07",
+        title: "Asli Heere",
+        genre: "Dual-Voice Call & Response • 80 BPM",
+        file: "audio/07-asli-heere.mp3",
+        downloadName: "Krishna Washington - Asli Heere.mp3"
+      },
+      {
+        num: "08",
+        title: "Muqaam (Outro)",
+        genre: "Cinematic Finale • 80 BPM",
+        file: "audio/08-muqaam.mp3",
+        downloadName: "Krishna Washington - Muqaam.mp3"
+      }
+    ];
+
+    const container = document.getElementById("trackContainer");
+    const audio = document.getElementById("audioEngine");
+    const masterPlayBtn = document.getElementById("masterPlayBtn");
+    const seekBar = document.getElementById("seekBar");
+    const timeReadout = document.getElementById("timeReadout");
+    const npTitle = document.getElementById("npTitle");
+    const npDownloadBtn = document.getElementById("npDownloadBtn");
+    const eqMini = document.getElementById("eqMini");
+
+    let currentIdx = 0;
+
+    function formatTime(sec) {
+      if (isNaN(sec)) return "0:00";
+      const m = Math.floor(sec / 60);
+      const s = Math.floor(sec % 60);
+      return `${m}:${s < 10 ? "0" : ""}${s}`;
+    }
+
+    function renderTracks() {
+      container.innerHTML = "";
+      albumTracks.forEach((track, idx) => {
+        const row = document.createElement("div");
+        row.className = "track-item" + (idx === currentIdx && !audio.paused ? " is-playing" : "");
+        row.innerHTML = `
+          <div class="t-num">${track.num}</div>
+          <div>
+            <div class="t-title">${track.title}</div>
+            <div class="t-sub">Krishna Washington</div>
+          </div>
+          <div class="t-genre">${track.genre}</div>
+          <div class="t-actions" onclick="event.stopPropagation()">
+            <button class="action-btn" onclick="playTrack(${idx})">
+              ${idx === currentIdx && !audio.paused ? "&#10074;&#10074; Pause" : "&#9654; Play"}
+            </button>
+            <a class="action-btn dl-btn" href="${track.file}" download="${track.downloadName}">
+              &darr; Free MP3
+            </a>
+          </div>
+        `;
+        row.addEventListener("click", () => playTrack(idx));
+        container.appendChild(row);
+      });
+    }
+
+    function loadTrack(idx) {
+      currentIdx = idx;
+      const t = albumTracks[idx];
+      audio.src = t.file;
+      npTitle.textContent = `${t.num}. ${t.title}`;
+      npDownloadBtn.href = t.file;
+      npDownloadBtn.download = t.downloadName;
+    }
+
+    function playTrack(idx) {
+      if (currentIdx !== idx || !audio.src) {
+        loadTrack(idx);
+      }
+      if (audio.paused) {
+        audio.play().catch(() => {
+          alert("Audio file not found yet! Make sure '" + albumTracks[idx].file + "' is placed in the 'audio' folder.");
+        });
+      } else {
+        audio.pause();
+      }
+    }
+
+    function togglePlay() {
+      if (!audio.src) loadTrack(0);
+      if (audio.paused) {
+        audio.play().catch(() => {
+          alert("Place your MP3 files inside the 'audio' folder to play directly on the site.");
+        });
+      } else {
+        audio.pause();
+      }
+    }
+
+    audio.addEventListener("play", () => {
+      masterPlayBtn.innerHTML = "&#10074;&#10074; Pause";
+      eqMini.classList.add("active");
+      renderTracks();
+    });
+
+    audio.addEventListener("pause", () => {
+      masterPlayBtn.innerHTML = "&#9654; Play";
+      eqMini.classList.remove("active");
+      renderTracks();
+    });
+
+    audio.addEventListener("timeupdate", () => {
+      if (audio.duration) {
+        seekBar.value = (audio.currentTime / audio.duration) * 100;
+        timeReadout.textContent = `${formatTime(audio.currentTime)} / ${formatTime(audio.duration)}`;
+      }
+    });
+
+    audio.addEventListener("ended", () => {
+      const next = (currentIdx + 1) % albumTracks.length;
+      playTrack(next);
+    });
+
+    seekBar.addEventListener("input", () => {
+      if (audio.duration) {
+        audio.currentTime = (seekBar.value / 100) * audio.duration;
+      }
+    });
+
+    loadTrack(0);
+    renderTracks();
+  </script>
+</body>
+</html>
